@@ -1,0 +1,9 @@
+Simulation only. No model was contacted.
+Before: simulated before | Model: not a real model
+After:  simulated after | Model: not a real model
+  order_quantity: REGRESSION | passed -> valid shape, wrong value
+  ticket_priority: REGRESSION | passed -> not valid JSON
+  ticket_label: REGRESSION | passed -> schema mismatch (enum)
+  item_list: PASSED BOTH | passed -> passed
+Observed regressions: 3. Inconclusive cases: 0.
+These are observations on this suite, not a model score or proof of the cause.
