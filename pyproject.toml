@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "outputreplay"
+version = "0.1.0"
+description = "Catch changes in your local language model's structured outputs before an upgrade."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = ["jsonschema>=4.22,<5"]
+
+[project.scripts]
+outputreplay = "outputreplay.cli:main"
+
+[tool.setuptools]
+packages = ["outputreplay"]
+
+[tool.setuptools.package-data]
+outputreplay = ["demo_cases.json"]
