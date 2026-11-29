@@ -1,0 +1,48 @@
+{
+  "cases": [
+    {
+      "id": "order_quantity",
+      "prompt": "Extract the SKU and quantity from this synthetic order: two units of SKU A17. Reply only with JSON with fields sku (string) and quantity (integer).",
+      "schema": {
+        "type": "object",
+        "properties": {"sku": {"type": "string"}, "quantity": {"type": "integer", "minimum": 1}},
+        "required": ["sku", "quantity"],
+        "additionalProperties": false
+      },
+      "expected": {"sku": "A17", "quantity": 2}
+    },
+    {
+      "id": "ticket_priority",
+      "prompt": "Rules: an outage is high priority; a typo is low priority. A customer reports an outage. Reply only with JSON with a priority field.",
+      "schema": {
+        "type": "object",
+        "properties": {"priority": {"type": "string", "enum": ["high", "low"]}},
+        "required": ["priority"],
+        "additionalProperties": false
+      },
+      "expected": {"priority": "high"}
+    },
+    {
+      "id": "ticket_label",
+      "prompt": "This is a fictional example. Classify 'I was charged twice' as billing, shipping or other. Reply only with an object containing a label field.",
+      "schema": {
+        "type": "object",
+        "properties": {"label": {"type": "string", "enum": ["billing", "shipping", "other"]}},
+        "required": ["label"],
+        "additionalProperties": false
+      },
+      "expected": {"label": "billing"}
+    },
+    {
+      "id": "item_list",
+      "prompt": "Extract the two shipped items in order: pen, then notebook. Reply only with a JSON object with an items array of strings.",
+      "schema": {
+        "type": "object",
+        "properties": {"items": {"type": "array", "items": {"type": "string"}, "minItems": 2, "maxItems": 2}},
+        "required": ["items"],
+        "additionalProperties": false
+      },
+      "expected": {"items": ["pen", "notebook"]}
+    }
+  ]
+}
