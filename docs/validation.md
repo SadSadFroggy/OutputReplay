@@ -27,7 +27,7 @@ Only then show the simulation. Ask the developer to bring one synthetic example 
 
 ## Decision rule
 
-**Continue cautiously** if at least three of the five can describe a meaningful past failure or costly workaround, at least two independently run a real case on their own system, and at least one reruns it after another change within two weeks. Independently installed or repeated use counts; stars, compliments, and demo views do not. This is a small signal to iterate, not product-market fit or Claude program eligibility.
+**Continue cautiously** if at least three of the five can describe a meaningful past failure or costly workaround, at least two independently run a real case on their own system, and at least one reruns it after another change within two weeks. Independently installed or repeated use counts; stars, compliments, and demo views do not.
 
 **Stop, contribute upstream, or narrow the problem** if the incident is rare, expected outputs are not concrete enough to compare, setup is harder than the workaround, or the user's existing eval tool already covers it without meaningful friction. Record disconfirming evidence as explicitly as supporting evidence.
 
